@@ -1,0 +1,80 @@
+{
+ "title": "Tips Bertahan Hidup Saat Dompet Tipis",
+ "description": "Cara ampuh bertahan hidup saat tanggal tua melanda dan saldo menipis. Bagaimana strategi hemat kamu di akhir bulan?",
+ "hashtags": "#dompettipis #tanggaltua #humor #lokal #komedi #shorts",
+ "scenes": [
+  {
+   "setting": "living room",
+   "expression": "shock",
+   "action": "point",
+   "other": "none",
+   "other_expression": "shock",
+   "fx": "impact",
+   "prop": "wallet",
+   "sign": "",
+   "caption": "Dompet Tipis Banget",
+   "say": "Akhir bulan tiba dan isi dompet kamu cuma tersisa selembar uang dua ribu rupiah?"
+  },
+  {
+   "setting": "kitchen",
+   "expression": "sad",
+   "action": "shrug",
+   "other": "cat",
+   "other_expression": "confused",
+   "fx": "rain",
+   "prop": "none",
+   "sign": "",
+   "caption": "Menu Makan Hemat",
+   "say": "Tenang saja, air putih hangat dan kerupuk bisa jadi hidangan mewah kelas dunia."
+  },
+  {
+   "setting": "office",
+   "expression": "panic",
+   "action": "run",
+   "other": "none",
+   "other_expression": "shock",
+   "fx": "speed",
+   "prop": "phone",
+   "sign": "",
+   "caption": "Pura-pura Sibuk",
+   "say": "Kalau ketemu teman di kantor, langsung pura-pura menelepon supaya tidak diajak nongkrong."
+  },
+  {
+   "setting": "office",
+   "expression": "smug",
+   "action": "sit",
+   "other": "boss",
+   "other_expression": "shock",
+   "fx": "sparkle",
+   "prop": "coffee",
+   "sign": "",
+   "caption": "Kopi Gratis Kantor",
+   "say": "Di pantry kantor, manfaatkan fasilitas secara maksimal sampai persediaan kopi gratis habis."
+  },
+  {
+   "setting": "bedroom at night",
+   "expression": "sleepy",
+   "action": "sleep",
+   "other": "none",
+   "other_expression": "shock",
+   "fx": "stars",
+   "prop": "bed",
+   "sign": "",
+   "caption": "Tidur Lebih Awal",
+   "say": "Tidur lebih awal adalah kunci utama supaya rasa lapar tidak menyerang di malam hari."
+  },
+  {
+   "setting": "living room",
+   "expression": "happy",
+   "action": "facepalm",
+   "other": "friend",
+   "other_expression": "smug",
+   "fx": "fire",
+   "prop": "none",
+   "sign": "",
+   "caption": "Tag Teman Hematmu",
+   "say": "Siapa nih yang dompetnya makin tipis di akhir bulan? Tag teman kamu yang paling hemat!"
+  }
+ ],
+ "voice": "Puck"
+}
