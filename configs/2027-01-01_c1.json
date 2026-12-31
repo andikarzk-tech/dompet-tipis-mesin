@@ -1,0 +1,68 @@
+{
+ "title": "Rezeki Cuma Numpang Lewat",
+ "description": "Gaji baru masuk pagi hari tapi langsung habis sebelum jam makan siang. Berapa jam gaji kamu biasanya bertahan?",
+ "hashtags": "#shorts #dompettipis #gajinumpanglewat #tanggaltua #humorindonesia #relatebanget",
+ "scenes": [
+  {
+   "setting": "office",
+   "expression": "happy",
+   "action": "sit",
+   "other": "boss",
+   "other_expression": "smug",
+   "fx": "sparkle",
+   "prop": "phone",
+   "sign": "",
+   "caption": "Notifikasi Gaji Masuk",
+   "say": "Hore, notifikasi gaji masuk jam sembilan pagi! Rasanya seperti jadi orang paling kaya se-dunia."
+  },
+  {
+   "setting": "office",
+   "expression": "panic",
+   "action": "type",
+   "other": "none",
+   "other_expression": "sad",
+   "fx": "fire",
+   "prop": "laptop",
+   "sign": "",
+   "caption": "Bayar Cicilan Auto-Debet",
+   "say": "Jam sembilan lewat lima, cicilan paylater, kontrakan, dan utang langsung terpotong otomatis."
+  },
+  {
+   "setting": "street",
+   "expression": "shock",
+   "action": "walk",
+   "other": "friend",
+   "other_expression": "happy",
+   "fx": "impact",
+   "prop": "wallet",
+   "sign": "",
+   "caption": "Teman Ajak Nongkrong",
+   "say": "Pas ketemu teman di jalan jam sepuluh, saldo di dompet sisa lima belas ribu rupiah saja."
+  },
+  {
+   "setting": "shop",
+   "expression": "sad",
+   "action": "facepalm",
+   "other": "none",
+   "other_expression": "sad",
+   "fx": "rain",
+   "prop": "food",
+   "sign": "",
+   "caption": "Makan Siang Hemat",
+   "say": "Akhirnya makan siang cuma bisa beli nasi bungkus tanpa lauk di warung sebelah."
+  },
+  {
+   "setting": "bedroom at night",
+   "expression": "cry",
+   "action": "sleep",
+   "other": "none",
+   "other_expression": "confused",
+   "fx": "stars",
+   "prop": "bed",
+   "sign": "",
+   "caption": "Rekor Gaji Tercepat",
+   "say": "Gaji cuma numpang lewat satu jam, rekor baru bulan ini! Tag teman kamu yang nasib gajinya sama persis kayak gini!"
+  }
+ ],
+ "voice": "Puck"
+}
