@@ -1,6 +1,76 @@
 {
-  "brand": "Parallel Earth",
-  "videos_per_day": 2,
+  "brand": "Dompet tipis",
+  "videos_per_day": 1,
   "youtube_channel_id": "",
-  "niche_mode": "whatif"
+  "niche_mode": "custom",
+  "visual": "cartoon",
+  "niche": "humor sehari-hari menghadapi akhir bulan dan dompet kosong",
+  "categories": [
+    "akhir bulan",
+    "dompet tipis",
+    "humor receh",
+    "tips bertahan hidup",
+    "sketsa komedi",
+    "realitas kosan",
+    "gaji numpang lewat"
+  ],
+  "tags": [
+    "dompet tipis",
+    "akhir bulan",
+    "lucu",
+    "komedi",
+    "gokil",
+    "relate",
+    "shorts"
+  ],
+  "cta_comment": "Kalian saldo atm-nya sisa berapa nih sekarang? Coba jujur di komentar!",
+  "subscribe_line": "Subscribe biar gak ketinggalan tips bertahan hidup akhir bulan!",
+  "character": {
+    "gaya": "mini",
+    "tokoh": "orang",
+    "motif": "polos",
+    "rambut": "topi",
+    "mata": "titik",
+    "kepala": 44,
+    "tinggi": 34,
+    "lebar": 22,
+    "garis": 0,
+    "kotak": 0,
+    "kulit": "#e2b192",
+    "baju": "#854f0b",
+    "celana": "#3c3489",
+    "helai": "#444441",
+    "warna_motif": "#ffffff",
+    "bagian": [
+      {
+        "skala": 1,
+        "geser": [
+          0,
+          0,
+          0
+        ],
+        "putar": 0,
+        "paket": "dasi",
+        "warna": "#e24b4a",
+        "warna2": "#e24b4a"
+      },
+      {
+        "skala": 1,
+        "geser": [
+          0,
+          0,
+          0
+        ],
+        "putar": 0,
+        "paket": "kacamata",
+        "warna": "#2b2b29",
+        "warna2": "#2b2b29"
+      }
+    ]
+  },
+  "theme": "humor",
+  "duration": 30,
+  "language": "id",
+  "tts_voice": "Puck",
+  "music": "ceria"
 }
