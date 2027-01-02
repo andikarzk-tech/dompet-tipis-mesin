@@ -1,0 +1,80 @@
+{
+ "title": "Derita Akhir Bulan yang Sangat Relate",
+ "description": "Beginilah siklus bertahan hidup saat dompet menipis di akhir bulan. Berapa sisa saldo rekeningmu sekarang?",
+ "hashtags": "#shorts #akhirbulan #dompettipis #lucu #relate #humorindonesia #tanggaltua",
+ "scenes": [
+  {
+   "setting": "bedroom",
+   "expression": "shock",
+   "action": "facepalm",
+   "other": "none",
+   "other_expression": "smug",
+   "fx": "impact",
+   "prop": "wallet",
+   "sign": "",
+   "caption": "Fase kritis akhir bulan",
+   "say": "Setiap akhir bulan tiba, isi dompetku selalu mendadak sunyi senyap seperti kuburan."
+  },
+  {
+   "setting": "office",
+   "expression": "panic",
+   "action": "sit",
+   "other": "boss",
+   "other_expression": "confused",
+   "fx": "fire",
+   "prop": "phone",
+   "sign": "",
+   "caption": "Saldo bikin merinding",
+   "say": "Pas buka aplikasi bank, saldonya tinggal empat digit, padahal tanggal gajian masih tujuh hari lagi."
+  },
+  {
+   "setting": "office",
+   "expression": "sad",
+   "action": "shrug",
+   "other": "none",
+   "other_expression": "smug",
+   "fx": "none",
+   "prop": "food",
+   "sign": "",
+   "caption": "Menu andalan tanggal tua",
+   "say": "Menu makan siang terpaksa berubah jadi nasi putih campur kecap asin ditambah doa tulus."
+  },
+  {
+   "setting": "office",
+   "expression": "shock",
+   "action": "run",
+   "other": "friend",
+   "other_expression": "happy",
+   "fx": "speed",
+   "prop": "none",
+   "sign": "",
+   "caption": "Ajakan nongkrong maut",
+   "say": "Lalu tiba-tiba teman kantor ngajak nongkrong mahal. Kan bikin keringat dingin bercucuran!"
+  },
+  {
+   "setting": "bedroom",
+   "expression": "smug",
+   "action": "point",
+   "other": "none",
+   "other_expression": "smug",
+   "fx": "idea",
+   "prop": "none",
+   "sign": "DIET KETAT",
+   "caption": "Alasan pamungkas kita",
+   "say": "Jurus andalanku saat diajak keluar cuma satu: pura-pura bilang lagi ikut program diet ketat."
+  },
+  {
+   "setting": "bedroom",
+   "expression": "cry",
+   "action": "fall",
+   "other": "cat",
+   "other_expression": "sleepy",
+   "fx": "rain",
+   "prop": "none",
+   "sign": "",
+   "caption": "Sisa berapa saldo kalian?",
+   "say": "Saldo kamu akhir bulan ini tersisa berapa rupiah? Tulis di komentar, mari kita saling menguatkan!"
+  }
+ ],
+ "voice": "Puck"
+}
